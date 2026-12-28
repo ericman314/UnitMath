@@ -576,7 +576,7 @@ export const units: Record<string, UnitProps> = {
   // illuminance
   lux: {
     prefixGroup: 'LONG',
-    value: '1 cd/m^2'
+    value: '1 lumen/m^2'
   },
   lx: {
     prefixGroup: 'SHORT',

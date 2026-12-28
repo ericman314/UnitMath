@@ -787,6 +787,11 @@ describe('unitmath', () => {
   })
 
   describe('to', () => {
+    test('converts lux to luminous flux per area', () => {
+      expect(unit('1 lx').to('lm/m^2').value).toEqual(1)
+      expect(unit('1 lm/cm^2').to('lux').value).toEqual(10000)
+    })
+
     test('should convert a unit using a target unit string', () => {
       const u1 = unit(5000, 'in')
       expect(u1.value).toEqual(5000)
