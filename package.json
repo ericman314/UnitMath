@@ -2,7 +2,7 @@
   "name": "unitmath",
   "version": "1.1.1",
   "description": "JavaScript library for unit conversion and arithmetic",
-  "main": "index.js",
+  "main": "./dist/UnitMath.js",
   "module": "./es/UnitMath.js",
   "exports": {
     ".": {
