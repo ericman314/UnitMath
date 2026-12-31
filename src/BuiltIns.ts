@@ -438,6 +438,19 @@ export const units: Record<string, UnitProps> = {
     value: '1 hertz'
   },
 
+  // Radioactivity
+  becquerel: {
+    prefixGroup: 'LONG',
+    formatPrefixes: ['', 'kilo', 'mega', 'giga', 'tera'],
+    value: '1/s',
+    aliases: ['becquerels']
+  },
+  Bq: {
+    prefixGroup: 'SHORT',
+    formatPrefixes: ['', 'k', 'M', 'G', 'T'],
+    value: '1 becquerel'
+  },
+
   // Angle
   rad: {
     quantity: 'ANGLE',
