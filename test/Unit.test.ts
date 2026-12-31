@@ -1611,6 +1611,16 @@ describe('unitmath', () => {
       expect(unit('5 millibar').toString()).toEqual('5 millibar')
       expect(unit('5 mbar').toString()).toEqual('5 mbar')
     })
+
+    test('should accept the IEC prefix exbi', () => {
+      expect(unit('1 exbibyte').to('EiB').toString()).toEqual('1 EiB')
+      expect(unit('1 exbibit').to('Eib').toString()).toEqual('1 Eib')
+      expect(unit(Math.pow(1024, 6), 'bytes').applyBestPrefix({ formatPrefixDefault: 'all', prefixMin: 1, prefixMax: 1 }).toString()).toEqual('1 exbibytes')
+    })
+
+    test('should still accept the old spelling exi', () => {
+      expect(unit('1 exibyte').to('exbibytes').toString()).toEqual('1 exbibytes')
+    })
   })
 
   describe('isCompound', () => {

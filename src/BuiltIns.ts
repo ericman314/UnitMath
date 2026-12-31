@@ -172,7 +172,8 @@ export const prefixes = {
     'gibi': Math.pow(1024, 3),
     'tebi': Math.pow(1024, 4),
     'pebi': Math.pow(1024, 5),
-    'exi': Math.pow(1024, 6),
+    'exbi': Math.pow(1024, 6),
+    'exi': Math.pow(1024, 6), // Former misspelling of 'exbi', kept for compatibility
     'zebi': Math.pow(1024, 7),
     'yobi': Math.pow(1024, 8)
   },
