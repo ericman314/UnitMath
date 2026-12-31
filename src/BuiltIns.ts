@@ -643,7 +643,7 @@ export const units: Record<string, UnitProps> = {
   eV: {
     prefixGroup: 'SHORT',
     formatPrefixes: ['u', 'm', '', 'k', 'M', 'G'],
-    value: '1.602176565e-19 J'
+    value: '1.602176634e-19 J' // Exact since the 2019 SI revision
   },
   electronvolt: {
     prefixGroup: 'LONG',

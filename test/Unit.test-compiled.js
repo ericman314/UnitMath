@@ -1676,7 +1676,11 @@ describe('unitmath', () => {
         expect(unit(1, 'Wb/m^2').equals(unit(1, 'T'))).toBeTruthy()
         expect(unit(1, 'Wb/A').equals(unit(1, 'H'))).toBeTruthy()
         expect(unit(1, 'ohm^-1').equals(unit(1, 'S'))).toBeTruthy()
-        expect(unit(1, 'eV').equals(unit(1.602176565e-19, 'J'))).toBeTruthy()
+      })
+
+      test('converts electronvolts using the exact SI definition', () => {
+        expect(unit('1 eV').to('J').value).toEqual(1.602176634e-19)
+        expect(unit('1.602176634e-19 J').to('electronvolts').value).toEqual(1)
       })
 
       test("For each built-in unit, 'name' should match key", () => {
